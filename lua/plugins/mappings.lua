@@ -1,5 +1,6 @@
 local snip = "<Leader>r"
 local lsp = "<Leader>l"
+local sb = "<Leader>j"
 return {
   {
     "AstroNvim/astrocore",
@@ -23,6 +24,12 @@ return {
           [snip .. "i"] = { "<Plug>SnipInfo", desc = " Info" },
           [snip .. "q"] = { "<Plug>SnipClose", desc = "󰅙 Close" },
           [lsp .. "c"] = { "<cmd>Codedocs<CR>", desc = "󰅽 Docs" },
+
+          -- nvim-scrollbar
+          [sb] = { desc = " Scrollbar" },
+          [sb .. "j"] = { "<cmd>ScrollbarJump", desc = " Scrollbar Jump" },
+          [sb .. "p"] = { "<cmd>ScrollbarPeek", desc = "󰈈 Scrollbar Peek" },
+          [sb .. "g"] = { "<cmd>ScrollbarGlance", desc = "󰡫 Scrollbar Glance" },
         },
         v = {
           [">"] = { ">gv", desc = "Indent" },
