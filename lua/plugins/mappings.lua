@@ -27,9 +27,9 @@ return {
 
           -- nvim-scrollbar
           [sb] = { desc = " Scrollbar" },
-          [sb .. "j"] = { "<cmd>ScrollbarJump", desc = " Scrollbar Jump" },
-          [sb .. "p"] = { "<cmd>ScrollbarPeek", desc = "󰈈 Scrollbar Peek" },
-          [sb .. "g"] = { "<cmd>ScrollbarGlance", desc = "󰡫 Scrollbar Glance" },
+          [sb .. "j"] = { "<cmd>ScrollbarJump<CR>", desc = " Scrollbar Jump" },
+          [sb .. "p"] = { "<cmd>ScrollbarPeek<CR>", desc = "󰈈 Scrollbar Peek" },
+          [sb .. "g"] = { "<cmd>ScrollbarGlance<CR>", desc = "󰡫 Scrollbar Glance" },
         },
         v = {
           [">"] = { ">gv", desc = "Indent" },
